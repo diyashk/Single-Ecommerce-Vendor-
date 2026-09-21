@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="24" fill="#FAF8F5"/>
+  <circle cx="200" cy="200" r="120" fill="#EEEAE2" opacity="0.5"/>
+  <!-- Headband -->
+  <path d="M120 180 C120 120 160 80 200 80 C240 80 280 120 280 180" stroke="#202124" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- Left ear cup -->
+  <rect x="100" y="170" width="50" height="70" rx="16" fill="#202124"/>
+  <rect x="108" y="178" width="34" height="54" rx="10" fill="#55585D"/>
+  <rect x="115" y="185" width="20" height="40" rx="6" fill="#C6A15B" opacity="0.3"/>
+  <!-- Right ear cup -->
+  <rect x="250" y="170" width="50" height="70" rx="16" fill="#202124"/>
+  <rect x="258" y="178" width="34" height="54" rx="10" fill="#55585D"/>
+  <rect x="265" y="185" width="20" height="40" rx="6" fill="#C6A15B" opacity="0.3"/>
+  <!-- Padding detail -->
+  <ellipse cx="125" cy="205" rx="8" ry="20" fill="#E5E1D8"/>
+  <ellipse cx="275" cy="205" rx="8" ry="20" fill="#E5E1D8"/>
+  <!-- Brand accent -->
+  <circle cx="200" cy="80" r="4" fill="#C6A15B"/>
+  <!-- Shadow -->
+  <ellipse cx="200" cy="300" rx="80" ry="8" fill="#202124" opacity="0.06"/>
+</svg>

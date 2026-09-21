@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="24" fill="#FAF8F5"/>
+  <circle cx="200" cy="200" r="120" fill="#EEEAE2" opacity="0.5"/>
+  <!-- Laptop base/keyboard -->
+  <path d="M80 260 L100 240 L300 240 L320 260 Z" fill="#55585D"/>
+  <rect x="100" y="240" width="200" height="20" rx="2" fill="#202124"/>
+  <!-- Keyboard detail -->
+  <rect x="120" y="244" width="160" height="12" rx="2" fill="#3C3F43"/>
+  <rect x="130" y="246" width="8" height="4" rx="1" fill="#55585D"/>
+  <rect x="142" y="246" width="8" height="4" rx="1" fill="#55585D"/>
+  <rect x="154" y="246" width="8" height="4" rx="1" fill="#55585D"/>
+  <rect x="166" y="246" width="8" height="4" rx="1" fill="#55585D"/>
+  <rect x="178" y="246" width="8" height="4" rx="1" fill="#55585D"/>
+  <rect x="190" y="246" width="8" height="4" rx="1" fill="#55585D"/>
+  <rect x="202" y="246" width="8" height="4" rx="1" fill="#55585D"/>
+  <rect x="214" y="246" width="8" height="4" rx="1" fill="#55585D"/>
+  <rect x="226" y="246" width="8" height="4" rx="1" fill="#55585D"/>
+  <rect x="238" y="246" width="8" height="4" rx="1" fill="#55585D"/>
+  <rect x="250" y="246" width="8" height="4" rx="1" fill="#55585D"/>
+  <!-- Trackpad -->
+  <rect x="175" y="250" width="50" height="8" rx="2" fill="#3C3F43"/>
+  <!-- Screen -->
+  <rect x="90" y="80" width="220" height="156" rx="8" fill="#202124"/>
+  <rect x="96" y="86" width="208" height="140" rx="4" fill="#F8F7F3"/>
+  <!-- Screen content -->
+  <rect x="112" y="100" width="80" height="10" rx="2" fill="#C6A15B" opacity="0.5"/>
+  <rect x="112" y="118" width="176" height="6" rx="2" fill="#E5E1D8"/>
+  <rect x="112" y="130" width="160" height="6" rx="2" fill="#E5E1D8"/>
+  <rect x="112" y="142" width="140" height="6" rx="2" fill="#E5E1D8"/>
+  <rect x="112" y="160" width="76" height="52" rx="6" fill="#EEEAE2"/>
+  <rect x="196" y="160" width="76" height="24" rx="4" fill="#C6A15B" opacity="0.15"/>
+  <rect x="196" y="190" width="76" height="22" rx="4" fill="#EEEAE2"/>
+  <!-- Hinge -->
+  <rect x="90" y="232" width="220" height="8" rx="2" fill="#3C3F43"/>
+  <!-- Shadow -->
+  <ellipse cx="200" cy="310" rx="100" ry="8" fill="#202124" opacity="0.06"/>
+</svg>

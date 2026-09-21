@@ -1,0 +1,226 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    [x-cloak] { display: none !important; }
+
+    :root,
+    [data-theme="light"] {
+        /* Light theme surfaces */
+        --color-dark: 248 248 250;
+        --color-dark-50: 255 255 255;
+        --color-dark-100: 255 255 255;
+        --color-dark-200: 244 244 246;
+        --color-dark-300: 228 228 231;
+        --color-dark-400: 212 212 216;
+        --color-dark-500: 161 161 170;
+        --color-dark-600: 113 113 122;
+        --color-dark-700: 82 82 91;
+        --color-dark-800: 63 63 70;
+        --color-dark-900: 24 24 27;
+
+        /* Light theme text */
+        --color-charcoal: 24 24 27;
+        --color-charcoal-light: 82 82 91;
+        --color-charcoal-50: 24 24 27;
+        --color-charcoal-100: 39 39 42;
+        --color-charcoal-200: 63 63 70;
+        --color-charcoal-300: 82 82 91;
+        --color-charcoal-400: 113 113 122;
+        --color-charcoal-500: 161 161 170;
+        --color-charcoal-600: 212 212 216;
+        --color-charcoal-700: 228 228 231;
+        --color-charcoal-800: 244 244 246;
+        --color-charcoal-900: 250 250 250;
+
+        --color-border: 229 229 233;
+        --color-ivory: 248 247 243;
+        --color-beige: 236 234 228;
+        --color-cream: 250 249 246;
+
+        /* Gold accent (themeable via Settings -> primary color) */
+        --color-gold: 198 161 91;
+        --color-gold-light: 216 189 130;
+        --color-gold-50: 251 246 235;
+        --color-gold-100: 245 232 204;
+        --color-gold-200: 235 209 153;
+        --color-gold-300: 216 189 130;
+        --color-gold-400: 198 161 91;
+        --color-gold-500: 176 138 58;
+        --color-gold-600: 140 110 46;
+        --color-gold-700: 104 82 35;
+        --color-gold-800: 69 54 23;
+        --color-gold-900: 34 27 12;
+    }
+
+    [data-theme="dark"] {
+        --color-dark: 13 13 13;
+        --color-dark-50: 26 26 26;
+        --color-dark-100: 28 28 28;
+        --color-dark-200: 34 34 34;
+        --color-dark-300: 42 42 42;
+        --color-dark-400: 51 51 51;
+        --color-dark-500: 68 68 68;
+        --color-dark-600: 85 85 85;
+        --color-dark-700: 119 119 119;
+        --color-dark-800: 153 153 153;
+        --color-dark-900: 187 187 187;
+
+        --color-charcoal: 229 229 229;
+        --color-charcoal-light: 153 153 153;
+        --color-charcoal-50: 26 26 26;
+        --color-charcoal-100: 34 34 34;
+        --color-charcoal-200: 42 42 42;
+        --color-charcoal-300: 85 85 85;
+        --color-charcoal-400: 119 119 119;
+        --color-charcoal-500: 153 153 153;
+        --color-charcoal-600: 187 187 187;
+        --color-charcoal-700: 213 213 213;
+        --color-charcoal-800: 229 229 229;
+        --color-charcoal-900: 245 245 245;
+
+        --color-border: 42 42 42;
+        --color-ivory: 248 247 243;
+        --color-beige: 42 42 42;
+        --color-cream: 26 26 26;
+
+        /* Gold accent (themeable via Settings -> primary color) */
+        --color-gold: 198 161 91;
+        --color-gold-light: 216 189 130;
+        --color-gold-50: 41 33 18;
+        --color-gold-100: 56 44 22;
+        --color-gold-200: 84 66 33;
+        --color-gold-300: 216 189 130;
+        --color-gold-400: 198 161 91;
+        --color-gold-500: 176 138 58;
+        --color-gold-600: 140 110 46;
+        --color-gold-700: 104 82 35;
+        --color-gold-800: 69 54 23;
+        --color-gold-900: 34 27 12;
+    }
+
+    html {
+        scroll-behavior: smooth;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    body {
+        @apply bg-dark text-charcoal font-sans;
+    }
+    ::selection {
+        @apply bg-gold/30 text-white;
+    }
+}
+
+@layer components {
+    .btn-primary {
+        @apply inline-flex items-center justify-center px-6 py-3 bg-gold text-[#141416] font-semibold text-sm rounded-btn transition-all duration-200 hover:bg-gold-300 hover:shadow-gold active:scale-[0.98];
+    }
+    .btn-secondary {
+        @apply inline-flex items-center justify-center px-6 py-3 bg-dark-100 text-charcoal font-medium text-sm rounded-btn border border-border transition-all duration-200 hover:bg-dark-200 hover:border-dark-400 active:scale-[0.98];
+    }
+    .btn-outline-gold {
+        @apply inline-flex items-center justify-center px-6 py-3 bg-transparent text-gold font-medium text-sm rounded-btn border-2 border-gold transition-all duration-200 hover:bg-gold hover:text-dark active:scale-[0.98];
+    }
+    .btn-ghost {
+        @apply inline-flex items-center justify-center px-4 py-2 text-charcoal-light font-medium text-sm rounded-btn transition-all duration-200 hover:bg-dark-200 hover:text-charcoal;
+    }
+    .btn-icon {
+        @apply inline-flex items-center justify-center w-10 h-10 rounded-btn text-charcoal-light transition-all duration-200 hover:bg-dark-200 hover:text-charcoal;
+    }
+    .input-field {
+        @apply w-full px-4 py-3 bg-dark-100 border border-border rounded-input text-sm text-charcoal placeholder-dark-600 outline-none transition-all duration-200 focus:border-gold focus:ring-2 focus:ring-gold/20;
+    }
+    .card {
+        @apply bg-dark-100 rounded-card border border-border shadow-card transition-all duration-300;
+    }
+    .card-hover {
+        @apply bg-dark-100 rounded-card border border-border shadow-card transition-all duration-300 hover:shadow-card-hover hover:border-dark-400;
+    }
+    .section-heading {
+        @apply font-heading text-2xl md:text-3xl font-semibold text-charcoal tracking-tight;
+    }
+    .section-subheading {
+        @apply text-charcoal-light text-sm mt-2;
+    }
+    .badge {
+        @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+    }
+    .badge-gold {
+        @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gold/15 text-gold-300;
+    }
+    .badge-success {
+        @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-500/15 text-emerald-400;
+    }
+    .badge-danger {
+        @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-500/15 text-red-400;
+    }
+    .divider {
+        @apply border-t border-border/60;
+    }
+    .product-card {
+        @apply bg-dark-100 rounded-card border border-border shadow-card transition-all duration-300 overflow-hidden;
+    }
+    .product-image {
+        @apply transition-transform duration-500 ease-out;
+    }
+    .product-actions {
+        @apply transition-all duration-300;
+    }
+    .gold-gradient {
+        @apply bg-gradient-to-r from-gold to-gold-light;
+    }
+    .text-gradient {
+        @apply bg-gradient-to-r from-gold to-gold-300 bg-clip-text text-transparent;
+    }
+}
+
+@layer utilities {
+    .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+/* Toast animations */
+.toast-enter {
+    animation: toastIn 0.4s cubic-bezier(0.21, 1.02, 0.73, 1) forwards;
+}
+.toast-leave {
+    animation: toastOut 0.3s cubic-bezier(0.06, 0.71, 0.55, 1) forwards;
+}
+@keyframes toastIn {
+    from { opacity: 0; transform: translateX(100%); }
+    to { opacity: 1; transform: translateX(0); }
+}
+@keyframes toastOut {
+    from { opacity: 1; transform: translateX(0); }
+    to { opacity: 0; transform: translateX(100%); }
+}
+
+/* Custom scrollbar for filter sidebar */
+.filter-scroll::-webkit-scrollbar {
+    width: 4px;
+}
+.filter-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+.filter-scroll::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 10px;
+}
+
+/* Price range slider */
+input[type="range"] {
+    @apply w-full h-1 bg-dark-300 rounded-lg appearance-none cursor-pointer;
+}
+input[type="range"]::-webkit-slider-thumb {
+    @apply appearance-none w-4 h-4 bg-gold rounded-full shadow-sm cursor-pointer border-2 border-dark;
+}
+input[type="range"]::-moz-range-thumb {
+    @apply w-4 h-4 bg-gold rounded-full shadow-sm cursor-pointer border-2 border-dark;
+}
